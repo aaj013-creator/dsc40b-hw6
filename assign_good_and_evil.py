@@ -1,7 +1,7 @@
 def assign_good_and_evil(graph):
     labeling = {}
 
-    for start in graph.nodes():
+    for start in graph.nodes:
         if start not in labeling:
             labeling[start] = 'good'
             queue = [start]
